@@ -1,7 +1,7 @@
-#MCT 403
-##U23MTE1065
 
 ## Input & Output Control - Intelligent AI
+course: MCT 403
+U23MTE1065
 
 A pushbutton and an LED wired to a microcontroller. Press the button once and the LED turns on. Press it again and the LED turns off. The same circuit is built on two boards: an Arduino Uno and an ESP32.
 
